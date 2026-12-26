@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="ROOTING OS — 规律，但不僵化；努力，但不透支；自由，但不失控。" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.deepseek.com ws://127.0.0.1:* ws://localhost:*; object-src 'none'; base-uri 'self';"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ROOTING" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+    <link rel="alternate icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>ROOTING OS · 个人生活操作系统</title>
+    <script>
+      // Apply the persisted theme before paint to avoid a flash of the wrong palette.
+      try {
+        const saved = localStorage.getItem('rooting-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const dark = saved === 'dark' || ((!saved || saved === 'system') && prefersDark);
+        document.documentElement.classList.toggle('dark', dark);
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#121b17' : '#f7f5ef');
+      } catch (_) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-CFlnK0nA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-zDnQoof1.css">
+  </head>
+  <body class="h-full">
+    <div id="root" class="min-h-full"></div>
+    <noscript>
+      <div style="padding: 32px; font-family: sans-serif; color: #1e2a23; background: #f7f5ef; min-height: 100vh">
+        <h1>ROOTING OS 需要 JavaScript</h1>
+        <p>这是一个本地优先的应用。请在浏览器中启用 JavaScript 后重新打开。</p>
+      </div>
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ROOTING OS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#274b3d" />
+      <stop offset="0.55" stop-color="#1e3a2f" />
+      <stop offset="1" stop-color="#15271f" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#d4b273" stop-opacity="0.16" />
+      <stop offset="1" stop-color="#d4b273" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#glow)" />
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#c8a96a" stroke-opacity="0.26" stroke-width="2" />
+  <circle cx="256" cy="222" r="7" fill="#d4b273" />
+  <path d="M256 292 C230 296 205 280 199 250 C227 245 249 262 256 292 Z" fill="#c7d3be" />
+  <path d="M256 278 C269 251 295 233 326 232 C327 261 305 282 256 278 Z" fill="#efe7d6" />
+  <path d="M256 248 L256 352" fill="none" stroke="#f2ebdd" stroke-width="15" stroke-linecap="round" />
+  <g fill="none" stroke="#c8a96a" stroke-linecap="round">
+    <path d="M256 350 C246 372 232 386 208 402" stroke-width="9" />
+    <path d="M256 350 C266 372 280 386 304 402" stroke-width="9" />
+    <path d="M256 350 L256 416" stroke-width="8" />
+    <path d="M208 402 C198 412 188 418 174 424" stroke-width="5" stroke-opacity="0.78" />
+    <path d="M304 402 C314 412 324 418 338 424" stroke-width="5" stroke-opacity="0.78" />
+  </g>
+</svg>
